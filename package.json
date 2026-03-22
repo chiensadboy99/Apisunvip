@@ -1,0 +1,23 @@
+{
+  "name": "sunwin-taixiu-api",
+  "version": "1.0.0",
+  "description": "API dự đoán Tài Xỉu SunWin - AURORA TOOL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "author": "NguyenTung2029",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
